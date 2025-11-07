@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Week4Loops", "Week4Loops\Week4Loops.csproj", "{C792F2B9-0FD9-482B-9ABE-675DC437AD14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Week4WhileLoop", "Week4WhileLoop\Week4WhileLoop.csproj", "{5AA97F87-CD97-4E7A-9988-F58889C7A0E1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C792F2B9-0FD9-482B-9ABE-675DC437AD14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C792F2B9-0FD9-482B-9ABE-675DC437AD14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C792F2B9-0FD9-482B-9ABE-675DC437AD14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C792F2B9-0FD9-482B-9ABE-675DC437AD14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5AA97F87-CD97-4E7A-9988-F58889C7A0E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5AA97F87-CD97-4E7A-9988-F58889C7A0E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5AA97F87-CD97-4E7A-9988-F58889C7A0E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5AA97F87-CD97-4E7A-9988-F58889C7A0E1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {58DF3DBB-7F1C-4E3F-B020-D5DE3F92A999}
+	EndGlobalSection
+EndGlobal
